@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <defs>
+    <linearGradient id="darkHair" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#23191C"/>
+      <stop offset="55%" stop-color="#191114"/>
+      <stop offset="100%" stop-color="#2D1F24"/>
+    </linearGradient>
+  </defs>
+  <path d="M 116 95 C 102 145, 98 225, 108 302 C 118 312, 134 316, 160 316 C 186 316, 202 312, 212 302 C 222 225, 218 145, 204 95 Z" fill="url(#darkHair)" stroke="#120B0D" stroke-width="1.5"/>
+  <!-- Soft hair strand depth -->
+  <path d="M 122 140 C 115 195, 114 255, 121 304" fill="none" stroke="#3B292F" stroke-width="2.2" opacity="0.55"/>
+  <path d="M 198 140 C 205 195, 206 255, 199 304" fill="none" stroke="#3B292F" stroke-width="2.2" opacity="0.55"/>
+</svg>

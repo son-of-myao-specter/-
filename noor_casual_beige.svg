@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <!-- Soft Pink Inner Top -->
+  <path d="M 138 172 L 182 172 L 181 226 L 139 226 Z" fill="#F7CBD6"/>
+  <!-- Cozy Cream Knit Cardigan -->
+  <path d="M 124 174 L 146 168 L 154 228 L 122 228 L 116 242 L 125 182 Z" fill="#F4E7D4" stroke="#BFA788" stroke-width="1.4"/>
+  <path d="M 196 174 L 174 168 L 166 228 L 198 228 L 204 242 L 195 182 Z" fill="#F4E7D4" stroke="#BFA788" stroke-width="1.4"/>
+  <!-- Wide-leg Chic Trousers -->
+  <path d="M 137 226 L 183 226 L 190 412 L 165 412 L 160 282 L 155 412 L 130 412 Z" fill="#DFCBB2" stroke="#A68D70" stroke-width="1.5"/>
+</svg>

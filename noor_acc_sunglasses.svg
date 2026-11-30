@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <!-- Chic Rose-Gold Sunglasses resting on head -->
+  <rect x="135" y="64" width="21" height="12" rx="5" fill="#4A2E35" opacity="0.88" stroke="#D4AF5A" stroke-width="1.4"/>
+  <rect x="164" y="64" width="21" height="12" rx="5" fill="#4A2E35" opacity="0.88" stroke="#D4AF5A" stroke-width="1.4"/>
+  <line x1="156" y1="69" x2="164" y2="69" stroke="#D4AF5A" stroke-width="1.6"/>
+</svg>

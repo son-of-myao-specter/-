@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <path d="M 111 168 L 146 158 L 160 172 L 174 158 L 209 168 L 218 225 L 203 227 L 196 196 L 195 257 L 125 257 L 124 196 L 117 227 L 102 225 Z" fill="#FFFFFF" stroke="#C5BEB5" stroke-width="1.4"/>
+  <!-- Collar -->
+  <polygon points="146,158 160,174 150,180" fill="#F4F0EA" stroke="#C5BEB5" stroke-width="1.2"/>
+  <polygon points="174,158 160,174 170,180" fill="#F4F0EA" stroke="#C5BEB5" stroke-width="1.2"/>
+  <line x1="160" y1="174" x2="160" y2="256" stroke="#DCD5CC" stroke-width="1.3"/>
+  <circle cx="160" cy="192" r="1.8" fill="#B5ADA4"/>
+  <circle cx="160" cy="212" r="1.8" fill="#B5ADA4"/>
+  <circle cx="160" cy="232" r="1.8" fill="#B5ADA4"/>
+</svg>

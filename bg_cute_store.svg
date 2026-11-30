@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <rect width="900" height="460" fill="#FAF0F4"/>
+      <!-- Display Shelves -->
+      <rect x="70" y="110" width="240" height="14" rx="6" fill="#E6C6A8"/>
+      <rect x="70" y="205" width="240" height="14" rx="6" fill="#E6C6A8"/>
+      <rect x="590" y="110" width="240" height="14" rx="6" fill="#E6C6A8"/>
+      <rect x="590" y="205" width="240" height="14" rx="6" fill="#E6C6A8"/>
+      <!-- Cute items silhouettes on shelves -->
+      <circle cx="120" cy="92" r="18" fill="#F5B2C3"/>
+      <rect x="175" y="76" width="28" height="34" rx="6" fill="#D4C2F0"/>
+      <circle cx="255" cy="90" r="19" fill="#F5DF98"/>
+      <circle cx="645" cy="92" r="18" fill="#A8D4C2"/>
+      <rect x="710" y="74" width="32" height="36" rx="6" fill="#F5B2C3"/>
+      <!-- Soft pastel floor -->
+      <rect x="0" y="345" width="900" height="115" fill="#F2DFD5"/>
+    </svg>

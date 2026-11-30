@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 220">
+      <path d="M 50 68 L 50 215" fill="none" stroke="#638768" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M 50 95 L 32 65 M 50 105 L 68 72" stroke="#638768" stroke-width="3.5" stroke-linecap="round"/>
+      <!-- Cluster of 3 delicate baby roses -->
+      <circle cx="50" cy="44" r="13" fill="#FFFDF9" stroke="#D2BFA8" stroke-width="1.4"/>
+      <circle cx="50" cy="44" r="6" fill="#F4D8B8"/>
+      <circle cx="30" cy="60" r="11" fill="#F9DCE3" stroke="#D2899C" stroke-width="1.3"/>
+      <circle cx="30" cy="60" r="5" fill="#E89DB0"/>
+      <circle cx="70" cy="66" r="11" fill="#FFFDF9" stroke="#D2BFA8" stroke-width="1.3"/>
+      <circle cx="70" cy="66" r="5" fill="#F4D8B8"/>
+    </svg>

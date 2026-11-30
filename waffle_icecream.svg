@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110">
+      <ellipse cx="70" cy="86" rx="58" ry="16" fill="#FFFDF9" stroke="#D8C8B4" stroke-width="2"/>
+      <path d="M 32 76 Q 70 42 108 76 Q 70 92 32 76 Z" fill="#E3A857" stroke="#B67B2E" stroke-width="1.8"/>
+      <!-- Vanilla & Pink Strawberry Ice Cream Scoops -->
+      <circle cx="62" cy="56" r="14" fill="#FFF7E4" stroke="#DFC9A4" stroke-width="1.4"/>
+      <circle cx="80" cy="58" r="13" fill="#F7B2C4" stroke="#D47A92" stroke-width="1.4"/>
+      <circle cx="70" cy="42" r="4" fill="#D9384D"/>
+    </svg>

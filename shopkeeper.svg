@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 340">
+  <!-- Friendly florist in sage apron -->
+  <ellipse cx="110" cy="322" rx="44" ry="8" fill="#4A3528" opacity="0.16"/>
+  <!-- Shirt -->
+  <path d="M 70 135 C 70 122, 150 122, 150 135 L 158 260 L 62 260 Z" fill="#F8F3EA" stroke="#C5B6A2" stroke-width="1.5"/>
+  <!-- Sage Green Florist Apron -->
+  <path d="M 80 142 L 140 142 L 146 275 L 74 275 Z" fill="#6E8B74" stroke="#4D6652" stroke-width="1.5"/>
+  <rect x="92" y="185" width="36" height="28" rx="4" fill="#5D7863" stroke="#4D6652" stroke-width="1.2"/>
+  <!-- Neck & Head -->
+  <rect x="100" y="105" width="20" height="24" rx="6" fill="#EBC2A8"/>
+  <ellipse cx="110" cy="78" rx="28" ry="33" fill="#F2CCB4" stroke="#C29478" stroke-width="1.5"/>
+  <!-- Neat hair & mustache -->
+  <path d="M 82 74 C 82 48, 138 48, 138 74 C 134 60, 86 60, 82 74 Z" fill="#3B322E"/>
+  <circle cx="99" cy="76" r="3" fill="#2A201D"/>
+  <circle cx="121" cy="76" r="3" fill="#2A201D"/>
+  <path d="M 97 93 Q 110 88 123 93" fill="none" stroke="#3B322E" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 101 99 Q 110 104 119 99" fill="none" stroke="#9B5E52" stroke-width="1.8" stroke-linecap="round"/>
+</svg>

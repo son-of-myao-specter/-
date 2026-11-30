@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <path d="M 122 104 C 120 70, 138 52, 160 52 C 182 52, 200 70, 198 104 C 194 92, 176 80, 160 76 C 144 80, 126 92, 122 104 Z" fill="#22171A" stroke="#120B0D" stroke-width="1.4"/>
+  <!-- Delicate face-framing tendrils -->
+  <path d="M 126 100 C 122 126, 124 150, 129 166" fill="none" stroke="#1E1417" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 194 100 C 198 126, 196 150, 191 166" fill="none" stroke="#1E1417" stroke-width="4" stroke-linecap="round"/>
+  <!-- Satin pink ribbon bow at top -->
+  <path d="M 160 56 C 147 46, 141 58, 156 60 Z" fill="#E88DA1" stroke="#B65B70" stroke-width="1.1"/>
+  <path d="M 160 56 C 173 46, 179 58, 164 60 Z" fill="#E88DA1" stroke="#B65B70" stroke-width="1.1"/>
+  <circle cx="160" cy="58" r="3.5" fill="#D46E85"/>
+</svg>

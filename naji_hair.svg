@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <defs>
+    <linearGradient id="najiHairGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22232A"/>
+      <stop offset="100%" stop-color="#111115"/>
+    </linearGradient>
+  </defs>
+  <!-- Stylish modern textured black hair -->
+  <path d="M 122 93 C 118 68, 129 44, 158 42 C 185 40, 202 58, 198 93 C 196 81, 192 73, 186 69 C 179 75, 169 77, 160 73 C 151 78, 140 77, 132 71 C 127 76, 124 84, 122 93 Z" fill="url(#najiHairGrad)" stroke="#0B0B0E" stroke-width="1.5"/>
+  <!-- Soft textured fringe locks -->
+  <path d="M 136 62 Q 148 74 157 69" fill="none" stroke="#353742" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 162 60 Q 173 72 183 66" fill="none" stroke="#353742" stroke-width="2.2" stroke-linecap="round"/>
+</svg>

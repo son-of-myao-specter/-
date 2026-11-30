@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 220">
+      <path d="M 50 72 Q 52 145 50 215" fill="none" stroke="#567C5B" stroke-width="5" stroke-linecap="round"/>
+      <path d="M 50 165 Q 25 130 32 98 Q 45 128 50 155 Z" fill="#6E9473"/>
+      <path d="M 50 175 Q 75 140 68 108 Q 55 138 50 165 Z" fill="#6E9473"/>
+      <!-- Graceful Tulip Cup -->
+      <path d="M 32 45 C 32 25, 44 20, 50 32 C 56 20, 68 25, 68 45 C 68 64, 58 74, 50 74 C 42 74, 32 64, 32 45 Z" fill="#F2859B" stroke="#C2546C" stroke-width="1.5"/>
+      <path d="M 42 44 C 42 26, 58 26, 58 44 C 58 62, 50 73, 50 73 C 50 73, 42 62, 42 44 Z" fill="#F9ACC0"/>
+    </svg>

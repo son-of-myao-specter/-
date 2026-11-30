@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <!-- White Sundress -->
+  <path d="M 138 176 L 182 176 L 198 345 Q 160 354 122 345 Z" fill="#FFFDF9" stroke="#C8BDB0" stroke-width="1.4"/>
+  <!-- Cropped Pastel Denim Jacket -->
+  <path d="M 123 172 L 146 167 L 152 214 L 120 214 L 114 238 L 124 182 Z" fill="#9BB7D4" stroke="#5E7B99" stroke-width="1.4"/>
+  <path d="M 197 172 L 174 167 L 168 214 L 200 214 L 206 238 L 196 182 Z" fill="#9BB7D4" stroke="#5E7B99" stroke-width="1.4"/>
+</svg>

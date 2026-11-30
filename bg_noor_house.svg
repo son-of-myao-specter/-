@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <defs>
+        <linearGradient id="nightRomantic" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#382B47"/>
+          <stop offset="60%" stop-color="#6E4E6E"/>
+          <stop offset="100%" stop-color="#C98A96"/>
+        </linearGradient>
+      </defs>
+      <rect width="900" height="460" fill="url(#nightRomantic)"/>
+      <!-- Crescent Moon & Stars -->
+      <circle cx="145" cy="78" r="24" fill="#FFF4CC"/>
+      <circle cx="155" cy="72" r="21" fill="#382B47"/>
+      <circle cx="310" cy="58" r="2.5" fill="#FFFDF9"/>
+      <circle cx="620" cy="65" r="2.5" fill="#FFFDF9"/>
+      <circle cx="760" cy="92" r="3" fill="#FFFDF9"/>
+      <!-- Elegant House Facade & Warm Doorway -->
+      <rect x="230" y="125" width="440" height="230" rx="12" fill="#FAF0E4" stroke="#C8A252" stroke-width="3"/>
+      <path d="M 390 355 L 390 215 A 60 55 0 0 1 510 215 L 510 355 Z" fill="#8C5843" stroke="#D4AF5A" stroke-width="3"/>
+      <!-- Warm Porch Lanterns -->
+      <circle cx="355" cy="215" r="11" fill="#FFE28A"/>
+      <circle cx="545" cy="215" r="11" fill="#FFE28A"/>
+      <!-- Garden Rose Bushes & Pathway -->
+      <rect x="0" y="355" width="900" height="105" fill="#E6D2BE"/>
+      <circle cx="215" cy="340" r="34" fill="#6E8B74"/>
+      <circle cx="685" cy="340" r="34" fill="#6E8B74"/>
+      <circle cx="210" cy="332" r="8" fill="#E36D84"/>
+      <circle cx="690" cy="332" r="8" fill="#E36D84"/>
+    </svg>

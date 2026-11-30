@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <rect width="900" height="460" fill="#231924"/>
+      <!-- Velvet Curtains -->
+      <path d="M 0 0 L 140 0 Q 115 230 145 460 L 0 460 Z" fill="#7D2438"/>
+      <path d="M 900 0 L 760 0 Q 785 230 755 460 L 900 460 Z" fill="#7D2438"/>
+      <!-- Glowing Big Cinema Screen -->
+      <rect x="175" y="42" width="550" height="230" rx="12" fill="#FFF9F0" stroke="#D4AF5A" stroke-width="5"/>
+      <rect x="190" y="56" width="520" height="202" rx="6" fill="#F8ECE6"/>
+      <!-- Warm Floor Lights & Seats -->
+      <rect x="0" y="345" width="900" height="115" fill="#3B1D2A"/>
+      <circle cx="240" cy="360" r="5" fill="#F3D47C"/>
+      <circle cx="450" cy="360" r="5" fill="#F3D47C"/>
+      <circle cx="660" cy="360" r="5" fill="#F3D47C"/>
+    </svg>

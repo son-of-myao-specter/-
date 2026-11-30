@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <defs>
+    <linearGradient id="darkHairFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#281C20"/>
+      <stop offset="100%" stop-color="#181013"/>
+    </linearGradient>
+  </defs>
+  <!-- Crown & side framing locks -->
+  <path d="M 121 106 C 118 72, 136 53, 160 53 C 184 53, 202 72, 199 106 C 203 145, 202 195, 193 236 C 189 212, 191 162, 191 114 C 183 96, 171 84, 160 78 C 149 84, 137 96, 129 114 C 129 162, 131 212, 127 236 C 118 195, 117 145, 121 106 Z" fill="url(#darkHairFront)" stroke="#120B0D" stroke-width="1.4"/>
+  <!-- Soft parted bangs -->
+  <path d="M 160 66 C 151 82, 141 95, 130 103 C 134 83, 146 68, 160 66 Z" fill="#23181B"/>
+  <path d="M 160 66 C 169 82, 179 95, 190 103 C 186 83, 174 68, 160 66 Z" fill="#23181B"/>
+  <!-- Glossy hair halo highlight -->
+  <path d="M 134 77 Q 147 69 156 74" fill="none" stroke="#5A424A" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+  <path d="M 164 74 Q 173 69 186 77" fill="none" stroke="#5A424A" stroke-width="2.5" stroke-linecap="round" opacity="0.7"/>
+</svg>

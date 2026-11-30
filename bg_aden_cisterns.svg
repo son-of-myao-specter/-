@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <defs>
+        <linearGradient id="adenSky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#FCE4C4"/>
+          <stop offset="60%" stop-color="#F8D2B0"/>
+          <stop offset="100%" stop-color="#EED9C4"/>
+        </linearGradient>
+      </defs>
+      <rect width="900" height="460" fill="url(#adenSky)"/>
+      <!-- Shamsan Volcanic Mountains in Crater -->
+      <polygon points="0,240 160,85 340,210 520,70 720,195 900,110 900,320 0,320" fill="#B58E74"/>
+      <polygon points="120,250 320,115 510,235 690,105 900,220 900,340 0,340" fill="#9E765C"/>
+      <!-- Historic Terraced Stone Cistern Basins -->
+      <path d="M 80 280 Q 450 250 820 280 L 860 360 Q 450 390 40 360 Z" fill="#C9B29B" stroke="#8C735B" stroke-width="2"/>
+      <ellipse cx="450" cy="318" rx="310" ry="34" fill="#89B4B8" stroke="#6E8B74" stroke-width="3"/>
+      <!-- Arched Historic Bridge & Stone Walls -->
+      <path d="M 190 255 L 710 255 L 710 288 L 620 288 A 40 24 0 0 0 540 288 L 490 288 A 40 24 0 0 0 410 288 L 360 288 A 40 24 0 0 0 280 288 L 190 288 Z" fill="#D8C3AE" stroke="#8C735B" stroke-width="2"/>
+      <!-- Lush Aden Trees & Bougainvillea -->
+      <circle cx="110" cy="260" r="46" fill="#6E8B74"/>
+      <circle cx="150" cy="272" r="34" fill="#5D7A63"/>
+      <circle cx="790" cy="255" r="50" fill="#6E8B74"/>
+      <circle cx="745" cy="270" r="36" fill="#829F87"/>
+      <circle cx="135" cy="248" r="14" fill="#D96B84" opacity="0.85"/>
+      <circle cx="775" cy="242" r="16" fill="#D96B84" opacity="0.85"/>
+      <!-- Stone Walkway -->
+      <rect x="0" y="365" width="900" height="95" fill="#E8D8C4"/>
+      <line x1="0" y1="365" x2="900" y2="365" stroke="#B59B80" stroke-width="3"/>
+    </svg>

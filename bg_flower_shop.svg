@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <rect width="900" height="460" fill="#FBF5EE"/>
+      <!-- Sage Green Boutique Woodwork -->
+      <rect x="0" y="0" width="900" height="65" fill="#6E8B74"/>
+      <text x="450" y="42" text-anchor="middle" fill="#FFFDF9" font-size="24" font-family="serif">BOUTIQUE DES FLEURS</text>
+      <!-- Flower Display Buckets -->
+      <rect x="65" y="235" width="60" height="75" rx="6" fill="#D8B894"/>
+      <circle cx="82" cy="222" r="16" fill="#E36D84"/>
+      <circle cx="108" cy="224" r="16" fill="#F5B2C3"/>
+      <rect x="775" y="235" width="60" height="75" rx="6" fill="#D8B894"/>
+      <circle cx="792" cy="222" r="16" fill="#F2B830"/>
+      <circle cx="818" cy="224" r="16" fill="#9B7EC8"/>
+      <!-- Warm Wooden Floor -->
+      <rect x="0" y="345" width="900" height="115" fill="#EAD6C0"/>
+    </svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <!-- Sage Silk Blouse -->
+  <path d="M 126 174 L 146 168 L 160 176 L 174 168 L 194 174 L 198 198 L 184 198 L 181 224 L 139 224 L 136 198 L 122 198 Z" fill="#9BB39E" stroke="#637D67" stroke-width="1.4"/>
+  <!-- Cream Long Skirt -->
+  <path d="M 138 224 L 182 224 L 206 372 Q 160 382 114 372 Z" fill="#F8EFE0" stroke="#C4AF8E" stroke-width="1.5"/>
+  <rect x="138" y="221" width="44" height="6" rx="2" fill="#C8A252"/>
+</svg>

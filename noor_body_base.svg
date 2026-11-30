@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <defs>
+    <linearGradient id="noorSkin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFE6D8"/>
+      <stop offset="100%" stop-color="#F7CBB7"/>
+    </linearGradient>
+    <linearGradient id="noorSkinShade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#EBB59E" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#FFE6D8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#EBB59E" stop-opacity="0.45"/>
+    </linearGradient>
+    <radialGradient id="noorBlush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F08A9E" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#F08A9E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="noorEyeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#241513"/>
+      <stop offset="65%" stop-color="#4B2C24"/>
+      <stop offset="100%" stop-color="#8A543E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft ground shadow -->
+  <ellipse cx="160" cy="448" rx="54" ry="9" fill="#5A4032" opacity="0.16"/>
+
+  <!-- Legs -->
+  <path d="M 139 262 L 137 355 L 139 422 L 152 422 L 154 355 L 155 262 Z" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.4"/>
+  <path d="M 165 262 L 166 355 L 168 422 L 181 422 L 183 355 L 181 262 Z" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.4"/>
+  <!-- Knee subtle highlights -->
+  <ellipse cx="146" cy="348" rx="4" ry="6" fill="#FFF2EA" opacity="0.55"/>
+  <ellipse cx="174" cy="348" rx="4" ry="6" fill="#FFF2EA" opacity="0.55"/>
+
+  <!-- Arms -->
+  <path d="M 129 172 C 117 192, 111 218, 114 252 C 112 260, 114 268, 119 269 C 123 269, 125 261, 124 253 C 125 224, 130 202, 137 184 Z" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M 191 172 C 203 192, 209 218, 206 252 C 208 260, 206 268, 201 269 C 197 269, 195 261, 196 253 C 195 224, 190 202, 183 184 Z" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.4" stroke-linejoin="round"/>
+
+  <!-- Torso & Neck -->
+  <path d="M 151 144 L 151 167 C 138 168, 128 172, 126 180 L 134 214 L 139 236 L 133 266 L 187 266 L 181 236 L 186 214 L 194 180 C 192 172, 182 168, 169 167 L 169 144 Z" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.4"/>
+  <!-- Neck shadow -->
+  <path d="M 151 146 Q 160 154 169 146 L 169 156 Q 160 160 151 156 Z" fill="#DDA58E" opacity="0.45"/>
+
+  <!-- Base modest undergarment (for clean layering) -->
+  <path d="M 134 185 Q 160 192 186 185 L 183 220 L 137 220 Z" fill="#F9E5EA"/>
+  <path d="M 136 242 L 184 242 L 186 266 L 134 266 Z" fill="#F9E5EA"/>
+
+  <!-- Ears -->
+  <ellipse cx="124" cy="112" rx="4.5" ry="7.5" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.3"/>
+  <ellipse cx="196" cy="112" rx="4.5" ry="7.5" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.3"/>
+
+  <!-- Head -->
+  <path d="M 125 102 C 125 74, 140 62, 160 62 C 180 62, 195 74, 195 102 C 195 128, 179 148, 160 149 C 141 148, 125 128, 125 102 Z" fill="url(#noorSkin)" stroke="#C8937E" stroke-width="1.5"/>
+  <path d="M 125 102 C 125 74, 140 62, 160 62 C 180 62, 195 74, 195 102 C 195 128, 179 148, 160 149 C 141 148, 125 128, 125 102 Z" fill="url(#noorSkinShade)"/>
+
+  <!-- Soft Rosy Cheeks -->
+  <ellipse cx="138" cy="121" rx="9" ry="5.5" fill="url(#noorBlush)"/>
+  <ellipse cx="182" cy="121" rx="9" ry="5.5" fill="url(#noorBlush)"/>
+
+  <!-- Eyebrows -->
+  <path d="M 136 96 Q 145 92 153 96" fill="none" stroke="#3B2520" stroke-width="1.8" stroke-linecap="round"/>
+  <path d="M 167 96 Q 175 92 184 96" fill="none" stroke="#3B2520" stroke-width="1.8" stroke-linecap="round"/>
+
+  <!-- Left Eye -->
+  <ellipse cx="145" cy="108" rx="7" ry="7.8" fill="#FFFFFF"/>
+  <ellipse cx="145.5" cy="108.5" rx="5.2" ry="6.2" fill="url(#noorEyeGrad)"/>
+  <circle cx="145.5" cy="108.5" r="2.6" fill="#160D0C"/>
+  <circle cx="143.5" cy="106" r="2" fill="#FFFFFF"/>
+  <circle cx="147.5" cy="111" r="1" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M 137 106 Q 145 99 153 106" fill="none" stroke="#241513" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 136 105 L 134 103 M 138 103 L 136.5 100.5" stroke="#241513" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Right Eye -->
+  <ellipse cx="175" cy="108" rx="7" ry="7.8" fill="#FFFFFF"/>
+  <ellipse cx="174.5" cy="108.5" rx="5.2" ry="6.2" fill="url(#noorEyeGrad)"/>
+  <circle cx="174.5" cy="108.5" r="2.6" fill="#160D0C"/>
+  <circle cx="172.5" cy="106" r="2" fill="#FFFFFF"/>
+  <circle cx="176.5" cy="111" r="1" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M 167 106 Q 175 99 183 106" fill="none" stroke="#241513" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 184 105 L 186 103 M 182 103 L 183.5 100.5" stroke="#241513" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Delicate Nose -->
+  <path d="M 159 115 Q 157.5 119 160 120" fill="none" stroke="#C88E78" stroke-width="1.4" stroke-linecap="round"/>
+
+  <!-- Gentle Smile -->
+  <path d="M 152 128 Q 160 135 168 128" fill="none" stroke="#C86D7C" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 155 130 Q 160 133.5 165 130" fill="#F29AA8" opacity="0.5"/>
+</svg>

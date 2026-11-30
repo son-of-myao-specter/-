@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <defs>
+    <linearGradient id="burgundyVelvet" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8F3248"/>
+      <stop offset="100%" stop-color="#5B1B2B"/>
+    </linearGradient>
+  </defs>
+  <path d="M 134 172 Q 160 184 186 172 L 181 224 L 139 224 Z" fill="#7D283C" stroke="#47121F" stroke-width="1.4"/>
+  <path d="M 139 224 C 118 272, 108 330, 108 386 Q 160 394 212 386 C 212 330, 202 272, 181 224 Z" fill="url(#burgundyVelvet)" stroke="#47121F" stroke-width="1.5"/>
+  <path d="M 150 226 L 143 386 M 170 226 L 177 386" stroke="#A84A61" stroke-width="1.4" opacity="0.6"/>
+  <rect x="138" y="220" width="44" height="7" rx="3" fill="#D8B268"/>
+</svg>

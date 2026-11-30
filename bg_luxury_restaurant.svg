@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <defs>
+        <radialGradient id="candleGlow" cx="50%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#4A2E2B"/>
+          <stop offset="100%" stop-color="#241517"/>
+        </radialGradient>
+      </defs>
+      <rect width="900" height="460" fill="url(#candleGlow)"/>
+      <!-- Warm Golden Chandeliers -->
+      <path d="M 240 0 L 240 55 M 200 65 Q 240 85 280 65" fill="none" stroke="#E5C07B" stroke-width="3"/>
+      <circle cx="205" cy="58" r="7" fill="#FFE6A3"/>
+      <circle cx="240" cy="64" r="8" fill="#FFE6A3"/>
+      <circle cx="275" cy="58" r="7" fill="#FFE6A3"/>
+      <path d="M 660 0 L 660 55 M 620 65 Q 660 85 700 65" fill="none" stroke="#E5C07B" stroke-width="3"/>
+      <circle cx="625" cy="58" r="7" fill="#FFE6A3"/>
+      <circle cx="660" cy="64" r="8" fill="#FFE6A3"/>
+      <circle cx="695" cy="58" r="7" fill="#FFE6A3"/>
+      <!-- Romantic Arched Windows -->
+      <path d="M 350 260 L 350 130 A 100 90 0 0 1 550 130 L 550 260 Z" fill="#3B2326" stroke="#C8A252" stroke-width="3"/>
+      <!-- Rich Carpet & Candlelit Table -->
+      <rect x="0" y="345" width="900" height="115" fill="#5A2430"/>
+      <ellipse cx="450" cy="365" rx="220" ry="38" fill="#FFFDF9" stroke="#D4AF5A" stroke-width="3"/>
+      <!-- Golden Candlestick in center of table -->
+      <rect x="446" y="318" width="8" height="32" fill="#D4AF5A"/>
+      <path d="M 450 302 C 455 310, 454 316, 450 316 C 446 316, 445 310, 450 302 Z" fill="#FFD166"/>
+    </svg>

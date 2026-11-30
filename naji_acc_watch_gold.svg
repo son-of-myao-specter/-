@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <!-- Classic Gold Wristwatch on left wrist -->
+  <rect x="98" y="264" width="16" height="6" rx="2" fill="#D4AF5A" stroke="#8C6D23" stroke-width="1.1"/>
+  <circle cx="106" cy="267" r="5" fill="#FFFDF9" stroke="#D4AF5A" stroke-width="1.6"/>
+</svg>

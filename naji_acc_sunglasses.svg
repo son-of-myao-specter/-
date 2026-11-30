@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <!-- Classic Sunglasses on Naji -->
+  <rect x="133" y="89" width="23" height="13" rx="4" fill="#191A1E" opacity="0.9" stroke="#D4AF5A" stroke-width="1.3"/>
+  <rect x="164" y="89" width="23" height="13" rx="4" fill="#191A1E" opacity="0.9" stroke="#D4AF5A" stroke-width="1.3"/>
+  <line x1="156" y1="94" x2="164" y2="94" stroke="#D4AF5A" stroke-width="1.6"/>
+</svg>

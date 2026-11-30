@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 480">
+  <path d="M 120 102 C 108 150, 106 218, 115 284 C 130 294, 190 294, 205 284 C 214 218, 212 150, 200 102 Z" fill="#1C1316" stroke="#120B0D" stroke-width="1.5"/>
+  <!-- High half-up volume puff -->
+  <ellipse cx="160" cy="54" rx="24" ry="15" fill="#23181C" stroke="#120B0D" stroke-width="1.4"/>
+</svg>

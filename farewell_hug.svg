@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 380">
+  <defs>
+    <linearGradient id="warmEve" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FCE7DC"/>
+      <stop offset="100%" stop-color="#F6D1C1"/>
+    </linearGradient>
+    <linearGradient id="noorPinkGown" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6C5D1"/>
+      <stop offset="100%" stop-color="#E38FA4"/>
+    </linearGradient>
+  </defs>
+  <!-- Soft romantic aura -->
+  <circle cx="230" cy="195" r="165" fill="url(#warmEve)" opacity="0.65"/>
+  <!-- Floating little hearts -->
+  <path d="M 135 88 C 135 80, 146 80, 146 88 C 146 80, 157 80, 157 88 C 157 98, 146 105, 146 105 C 146 105, 135 98, 135 88 Z" fill="#E37B92" opacity="0.75"/>
+  <path d="M 315 76 C 315 70, 323 70, 323 76 C 323 70, 331 70, 331 76 C 331 83, 323 89, 323 89 C 323 89, 315 83, 315 76 Z" fill="#D8A25E" opacity="0.8"/>
+  <path d="M 225 48 C 225 41, 234 41, 234 48 C 234 41, 243 41, 243 48 C 243 56, 234 62, 234 62 C 234 62, 225 56, 225 48 Z" fill="#E37B92" opacity="0.85"/>
+
+  <!-- Noor Back Long Hair -->
+  <path d="M 220 126 C 205 185, 206 265, 218 335 L 306 335 C 316 265, 312 185, 294 126 Z" fill="#1B1215"/>
+
+  <!-- Naji Body (leaning in warmly from left) -->
+  <path d="M 118 192 C 118 176, 198 176, 206 196 L 214 355 L 116 355 Z" fill="#F9F6F0" stroke="#C8B9A6" stroke-width="1.6"/>
+  <!-- Naji Navy Blazer -->
+  <path d="M 116 192 L 154 184 L 166 245 L 178 186 L 208 196 L 214 355 L 114 355 Z" fill="#273447" stroke="#18212E" stroke-width="1.6"/>
+
+  <!-- Noor Dress -->
+  <path d="M 214 196 C 222 184, 286 184, 294 198 L 314 355 L 204 355 Z" fill="url(#noorPinkGown)" stroke="#C66B82" stroke-width="1.6"/>
+
+  <!-- Naji Head (tilted tenderly kissing Noor's cheek) -->
+  <g transform="rotate(14 176 132)">
+    <ellipse cx="176" cy="126" rx="33" ry="39" fill="#F2C9B0" stroke="#BD8D72" stroke-width="1.5"/>
+    <!-- Naji Black Hair -->
+    <path d="M 142 120 C 140 92, 155 78, 178 78 C 199 78, 211 93, 209 120 C 204 106, 150 104, 142 120 Z" fill="#17171D"/>
+    <!-- Happy closed eye -->
+    <path d="M 182 122 Q 190 117 198 122" fill="none" stroke="#181515" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Kissing lips on Noor's cheek -->
+    <path d="M 204 138 Q 210 135 208 141 Q 211 146 204 144" fill="none" stroke="#A65E53" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Noor Head (blushing happily with eyes closed in sweet smile) -->
+  <g transform="rotate(-5 256 138)">
+    <ellipse cx="256" cy="136" rx="32" ry="37" fill="#FFE2D3" stroke="#C8937E" stroke-width="1.5"/>
+    <!-- Front hair -->
+    <path d="M 223 132 C 222 102, 237 88, 256 88 C 275 88, 290 102, 289 132 C 280 116, 266 108, 256 104 C 246 108, 232 116, 223 132 Z" fill="#211619"/>
+    <!-- Rosy cheeks -->
+    <ellipse cx="236" cy="146" rx="9" ry="5.5" fill="#F08098" opacity="0.6"/>
+    <ellipse cx="274" cy="146" rx="9" ry="5.5" fill="#F08098" opacity="0.6"/>
+    <!-- Happy curved eyes -->
+    <path d="M 237 134 Q 244 128 251 134" fill="none" stroke="#241513" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 262 134 Q 269 128 276 134" fill="none" stroke="#241513" stroke-width="2.2" stroke-linecap="round"/>
+    <!-- Sweet smile -->
+    <path d="M 249 152 Q 256 159 264 152" fill="none" stroke="#C86D7C" stroke-width="2.2" stroke-linecap="round"/>
+  </g>
+
+  <!-- Naji's embracing arm around Noor -->
+  <path d="M 142 215 C 175 245, 225 252, 266 242 C 274 240, 276 252, 266 256 C 222 268, 168 260, 134 232 Z" fill="#273447" stroke="#18212E" stroke-width="1.5"/>
+  <ellipse cx="271" cy="248" rx="9" ry="7" fill="#F2C9B0" stroke="#BD8D72" stroke-width="1.3"/>
+
+  <!-- Bouquet held lovingly in Noor's arms -->
+  <g transform="translate(275, 225) rotate(12)">
+    <!-- Bouquet wrap -->
+    <polygon points="15,45 65,45 48,108 32,108" fill="#F5E6D3" stroke="#C8A252" stroke-width="1.6"/>
+    <path d="M 30 78 Q 40 84 50 78" fill="none" stroke="#D97A8F" stroke-width="4" stroke-linecap="round"/>
+    <!-- Foliage -->
+    <ellipse cx="22" cy="36" rx="12" ry="7" transform="rotate(-25 22 36)" fill="#6E8B74"/>
+    <ellipse cx="58" cy="36" rx="12" ry="7" transform="rotate(25 58 36)" fill="#6E8B74"/>
+    <!-- Roses -->
+    <circle cx="28" cy="32" r="11" fill="#E36D84" stroke="#B64960" stroke-width="1.2"/>
+    <circle cx="42" cy="24" r="12" fill="#D63E52" stroke="#9E2435" stroke-width="1.2"/>
+    <circle cx="54" cy="34" r="10.5" fill="#F4A4B6" stroke="#C86D82" stroke-width="1.2"/>
+    <circle cx="38" cy="39" r="10" fill="#FFFDF9" stroke="#D8C8B8" stroke-width="1.2"/>
+    <circle cx="49" cy="41" r="8" fill="#E8B94B"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460">
+      <defs>
+        <linearGradient id="seaGrad" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#DDF0F5"/>
+          <stop offset="100%" stop-color="#A6D2DF"/>
+        </linearGradient>
+      </defs>
+      <rect width="900" height="460" fill="url(#seaGrad)"/>
+      <!-- Aden Sea Waves in Background -->
+      <path d="M 0 250 Q 150 235 300 250 T 600 250 T 900 250 L 900 350 L 0 350 Z" fill="#7BB4C7"/>
+      <!-- Wooden Coastal Terrace -->
+      <rect x="0" y="335" width="900" height="125" fill="#D8B894"/>
+      <line x1="0" y1="335" x2="900" y2="335" stroke="#8C6844" stroke-width="4"/>
+      <!-- Decorative Fish Sign -->
+      <ellipse cx="450" cy="95" rx="95" ry="34" fill="#FFFDF9" stroke="#58899C" stroke-width="3"/>
+      <path d="M 415 95 Q 445 72 475 95 Q 445 118 415 95 Z M 475 95 L 492 82 L 492 108 Z" fill="#58899C"/>
+    </svg>

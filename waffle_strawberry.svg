@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110">
+      <ellipse cx="70" cy="86" rx="58" ry="16" fill="#FFFDF9" stroke="#D8C8B4" stroke-width="2"/>
+      <!-- Golden Waffle Grid -->
+      <path d="M 32 76 Q 70 42 108 76 Q 70 92 32 76 Z" fill="#E3A857" stroke="#B67B2E" stroke-width="1.8"/>
+      <path d="M 48 64 L 84 82 M 58 57 L 94 76 M 84 62 L 50 82 M 72 56 L 40 76" stroke="#B67B2E" stroke-width="1.5"/>
+      <!-- Whipped Cream & Fresh Strawberries -->
+      <circle cx="70" cy="60" r="12" fill="#FFFDF9"/>
+      <path d="M 54 56 C 54 44, 68 44, 68 56 C 68 65, 61 70, 61 70 C 61 70, 54 65, 54 56 Z" fill="#E03E52"/>
+      <path d="M 72 54 C 72 42, 86 42, 86 54 C 86 63, 79 68, 79 68 C 79 68, 72 63, 72 54 Z" fill="#E03E52"/>
+    </svg>

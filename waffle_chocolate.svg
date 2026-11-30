@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 110">
+      <ellipse cx="70" cy="86" rx="58" ry="16" fill="#FFFDF9" stroke="#D8C8B4" stroke-width="2"/>
+      <path d="M 32 76 Q 70 42 108 76 Q 70 92 32 76 Z" fill="#E3A857" stroke="#B67B2E" stroke-width="1.8"/>
+      <!-- Rich Chocolate Drizzle & Chunks -->
+      <path d="M 42 68 Q 56 52 70 66 Q 84 52 98 68 Q 70 84 42 68 Z" fill="#4E2D1E"/>
+      <rect x="60" y="50" width="12" height="10" rx="2" transform="rotate(-12 60 50)" fill="#6B3F2B" stroke="#3B2014" stroke-width="1"/>
+      <rect x="73" y="53" width="11" height="9" rx="2" transform="rotate(15 73 53)" fill="#6B3F2B" stroke="#3B2014" stroke-width="1"/>
+    </svg>
