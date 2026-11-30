@@ -1,0 +1,1803 @@
+/* ==========================================================================
+   NOORY — Romantic Storybook, 2D Dress-Up & Digital Magazine
+   Palette: Ivory, Cream, Soft Pink, Botanical Green, Soft Gold, Warm Brown
+   ========================================================================== */
+
+:root {
+  --bg-ivory: #FAF5EC;
+  --bg-cream: #F3E9D8;
+  --bg-card: #FFFDF9;
+  --pink-soft: #F7D6DF;
+  --pink-mid: #E5879E;
+  --pink-deep: #C45B76;
+  --sage-green: #6E8B74;
+  --sage-light: #E8F0E9;
+  --gold-soft: #E8CE96;
+  --gold-main: #C49B45;
+  --gold-deep: #8C6923;
+  --brown-dark: #432E22;
+  --brown-mid: #6E503E;
+  --brown-light: #9A7D6B;
+  --shadow-soft: 0 10px 28px rgba(67, 46, 34, 0.08);
+  --shadow-card: 0 6px 20px rgba(67, 46, 34, 0.06);
+  --radius-lg: 22px;
+  --radius-md: 15px;
+  --radius-sm: 10px;
+  --font-main: "Tajawal", "Cairo", "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif;
+  --font-serif: "Amiri", "Traditional Arabic", "Noto Naskh Arabic", Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--font-main);
+  background-color: var(--bg-ivory);
+  background-image:
+    radial-gradient(circle at 12% 14%, rgba(243, 198, 207, 0.28) 0%, transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(110, 139, 116, 0.14) 0%, transparent 45%);
+  color: var(--brown-dark);
+  line-height: 1.65;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-tap-highlight-color: transparent;
+}
+
+img, svg {
+  max-width: 100%;
+  display: block;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   HEADER & MODALS
+   ========================================================================== */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 90;
+  background: rgba(250, 245, 236, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(196, 155, 69, 0.28);
+  padding: 10px 14px;
+}
+
+.header-inner {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.brand-badge {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.brand-title {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: 0.08em;
+  color: var(--brown-dark);
+}
+
+.scene-step-pill {
+  background: var(--pink-soft);
+  color: var(--pink-deep);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 3px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 91, 118, 0.25);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.btn-ghost-sm {
+  min-height: 40px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(196, 155, 69, 0.45);
+  background: var(--bg-card);
+  color: var(--brown-dark);
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.18s ease, background 0.18s ease;
+}
+
+.btn-ghost-sm:hover {
+  background: var(--bg-cream);
+}
+
+.btn-danger-soft {
+  border-color: rgba(196, 91, 118, 0.4);
+  color: var(--pink-deep);
+}
+
+/* Toast */
+.toast-banner {
+  position: fixed;
+  bottom: 22px;
+  left: 50%;
+  transform: translateX(-50%) translateY(120%);
+  z-index: 200;
+  background: var(--brown-dark);
+  color: #FFFDF9;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.22);
+  opacity: 0;
+  pointer-events: none;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+  max-width: 92vw;
+  text-align: center;
+}
+
+.toast-banner.show {
+  transform: translateX(-50%) translateY(0);
+  opacity: 1;
+}
+
+/* Modal */
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 250;
+  background: rgba(42, 28, 20, 0.55);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.modal-card {
+  background: var(--bg-card);
+  border: 2px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 26px 22px;
+  max-width: 420px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+}
+
+.modal-icon {
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.modal-card h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--brown-dark);
+}
+
+.modal-card p {
+  margin: 0 0 18px;
+  color: var(--brown-mid);
+  font-size: 0.95rem;
+}
+
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   BUTTONS
+   ========================================================================== */
+.btn {
+  min-height: 48px;
+  padding: 11px 22px;
+  border-radius: 999px;
+  border: none;
+  font-family: var(--font-main);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+  touch-action: manipulation;
+  text-align: center;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn-lg {
+  min-height: 52px;
+  padding: 13px 28px;
+  font-size: 1.05rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.btn-rose {
+  background: linear-gradient(135deg, #E5879E 0%, #C85E78 100%);
+  color: #FFFDF9;
+  box-shadow: 0 6px 16px rgba(200, 94, 120, 0.28);
+}
+
+.btn-rose:hover {
+  box-shadow: 0 8px 20px rgba(200, 94, 120, 0.36);
+}
+
+.btn-gold {
+  background: linear-gradient(135deg, #DFBE74 0%, #BA8F38 100%);
+  color: #FFFDF9;
+  box-shadow: 0 6px 16px rgba(186, 143, 56, 0.28);
+}
+
+.btn-cream {
+  background: var(--bg-card);
+  color: var(--brown-dark);
+  border: 1.8px solid rgba(196, 155, 69, 0.55);
+  box-shadow: 0 4px 12px rgba(67, 46, 34, 0.06);
+}
+
+.btn-cream:hover {
+  background: var(--bg-cream);
+}
+
+/* ==========================================================================
+   SCENES & TRANSITIONS
+   ========================================================================== */
+.app-root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.scene {
+  animation: sceneFadeIn 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+  padding: 18px 14px 42px;
+}
+
+@keyframes sceneFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.scene-container {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.wide-container {
+  max-width: 1040px;
+}
+
+.section-heading,
+.stop-header {
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.stop-badge {
+  display: inline-block;
+  background: var(--sage-light);
+  color: var(--sage-green);
+  border: 1px solid rgba(110, 139, 116, 0.35);
+  font-size: 0.82rem;
+  font-weight: 700;
+  padding: 3px 14px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+
+.section-heading h2,
+.stop-header h2 {
+  margin: 0 0 4px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 2.05rem);
+  color: var(--brown-dark);
+}
+
+.section-heading p {
+  margin: 0;
+  color: var(--brown-mid);
+  font-size: 0.96rem;
+}
+
+.instruction-hint {
+  text-align: center;
+  color: var(--brown-mid);
+  font-weight: 600;
+  margin: 14px 0 10px;
+  font-size: 0.96rem;
+}
+
+.scene-nav-footer {
+  margin-top: 24px;
+  text-align: center;
+}
+
+/* ==========================================================================
+   SCENE 0: OPENING SCENE (10 Pink Roses + 4 White Baby Roses + Dodge Button)
+   ========================================================================== */
+#scene-opening {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.opening-stage {
+  position: relative;
+  width: 100%;
+  max-width: 680px;
+  min-height: 540px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 46px 16px;
+}
+
+.botanical-frame {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.deco-rose {
+  position: absolute;
+  filter: drop-shadow(0 4px 8px rgba(67, 46, 34, 0.12));
+  transition: transform 0.6s ease;
+}
+
+.pink-rose {
+  width: clamp(44px, 9vw, 64px);
+  height: clamp(44px, 9vw, 64px);
+}
+
+.baby-rose {
+  width: clamp(32px, 6.5vw, 44px);
+  height: clamp(32px, 6.5vw, 44px);
+}
+
+/* 10 Pink Roses arranged gracefully around the perimeter */
+.r1  { top: 2%;    right: 12%; transform: rotate(-15deg); }
+.r2  { top: 0%;    left: 50%;  transform: translateX(-50%) rotate(8deg); }
+.r3  { top: 2%;    left: 12%;  transform: rotate(22deg); }
+.r4  { top: 24%;   right: 1%;  transform: rotate(-28deg); }
+.r5  { top: 24%;   left: 1%;   transform: rotate(30deg); }
+.r6  { bottom: 24%; right: 1%; transform: rotate(-18deg); }
+.r7  { bottom: 24%; left: 1%;  transform: rotate(18deg); }
+.r8  { bottom: 2%; right: 12%; transform: rotate(15deg); }
+.r9  { bottom: 0%; left: 50%;  transform: translateX(-50%) rotate(-10deg); }
+.r10 { bottom: 2%; left: 12%;  transform: rotate(-22deg); }
+
+/* 4 Small White Baby Roses nestled between the pink roses */
+.b1 { top: 8%;    right: 30%; transform: rotate(12deg); }
+.b2 { top: 8%;    left: 30%;  transform: rotate(-14deg); }
+.b3 { bottom: 8%; right: 30%; transform: rotate(-16deg); }
+.b4 { bottom: 8%; left: 30%;  transform: rotate(14deg); }
+
+.opening-center-card {
+  position: relative;
+  z-index: 5;
+  background: rgba(255, 253, 249, 0.94);
+  border: 2px solid var(--gold-soft);
+  border-radius: 28px;
+  padding: 32px 22px;
+  width: 100%;
+  max-width: 500px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  margin-top: -18px; /* Slightly above exact center */
+}
+
+.storybook-kicker {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--sage-green);
+  background: var(--sage-light);
+  padding: 4px 14px;
+  border-radius: 999px;
+  margin-bottom: 12px;
+}
+
+.opening-question {
+  font-family: var(--font-serif);
+  font-size: clamp(1.55rem, 5vw, 2.25rem);
+  line-height: 1.45;
+  color: var(--brown-dark);
+  margin: 0 0 18px;
+}
+
+.opening-buttons-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 14px;
+  position: relative;
+}
+
+.dodge-btn {
+  transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s ease;
+  z-index: 15;
+}
+
+/* ==========================================================================
+   DIALOGUE BUBBLES
+   ========================================================================== */
+.dialogue-bubble {
+  background: var(--bg-card);
+  border: 1.6px solid var(--gold-soft);
+  border-radius: 18px;
+  padding: 13px 18px;
+  margin: 10px auto;
+  max-width: 640px;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+  font-size: 1.02rem;
+  font-weight: 600;
+  color: var(--brown-dark);
+}
+
+.dialogue-bubble p {
+  margin: 4px 0 0;
+}
+
+.speaker-tag {
+  display: inline-block;
+  font-size: 0.82rem;
+  font-weight: 800;
+  color: var(--pink-deep);
+  background: rgba(247, 214, 223, 0.55);
+  padding: 1px 10px;
+  border-radius: 999px;
+  margin-left: 6px;
+}
+
+.dialogue-bubble.soft-pink {
+  background: #FFF6F8;
+  border-color: rgba(229, 135, 158, 0.55);
+}
+
+.dialogue-bubble.warm-gold {
+  background: #FFFBF2;
+  border-color: rgba(196, 155, 69, 0.6);
+}
+
+.dialogue-bubble.sage-card {
+  background: #F4F9F5;
+  border-color: rgba(110, 139, 116, 0.5);
+}
+
+.dialogue-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 14px 0;
+}
+
+/* ==========================================================================
+   SCENE 1: LIFE CONTRACT (عقد العمر)
+   ========================================================================== */
+.parchment-card {
+  background: linear-gradient(180deg, #FFFDF8 0%, #F7EEDB 100%);
+  border-radius: 24px;
+  padding: 14px;
+  box-shadow: 0 14px 36px rgba(67, 46, 34, 0.12);
+  border: 1px solid rgba(196, 155, 69, 0.45);
+}
+
+.parchment-border {
+  border: 2px solid var(--gold-main);
+  border-radius: 18px;
+  padding: 26px 20px;
+  text-align: center;
+  position: relative;
+}
+
+.contract-ornament {
+  color: var(--gold-main);
+  font-size: 1.2rem;
+  letter-spacing: 6px;
+}
+
+.contract-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.85rem, 5vw, 2.5rem);
+  margin: 6px 0 2px;
+  color: var(--brown-dark);
+}
+
+.contract-subtitle {
+  margin: 0 0 18px;
+  color: var(--brown-light);
+  font-size: 0.92rem;
+}
+
+.contract-body {
+  background: rgba(255, 253, 249, 0.78);
+  border-radius: 16px;
+  padding: 20px 16px;
+  margin: 0 auto 22px;
+  border: 1px dashed rgba(196, 155, 69, 0.6);
+}
+
+.contract-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.25rem, 3.8vw, 1.65rem);
+  line-height: 1.85;
+  color: var(--brown-dark);
+  margin: 0;
+  font-weight: 700;
+}
+
+.contract-signature-section {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.signature-label {
+  font-weight: 700;
+  color: var(--brown-mid);
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.signature-pad {
+  width: 100%;
+  max-width: 300px;
+  height: 104px;
+  background: #FFFDF9;
+  border: 2px dashed var(--gold-main);
+  border-radius: 16px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.signature-pad:hover {
+  border-color: var(--pink-deep);
+  transform: translateY(-2px);
+}
+
+.signature-pad.signed {
+  border-style: solid;
+  border-color: var(--sage-green);
+  background: #FFFDF9;
+  cursor: default;
+}
+
+.signature-placeholder {
+  color: var(--brown-light);
+  font-weight: 700;
+  font-size: 0.96rem;
+  animation: pulseHint 2s infinite;
+}
+
+@keyframes pulseHint {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+
+.signature-svg {
+  width: 220px;
+  height: 82px;
+}
+
+.signature-svg.animate .sig-path {
+  stroke-dasharray: 280;
+  stroke-dashoffset: 280;
+  animation: drawStroke 1.2s ease forwards;
+}
+
+.signature-svg.animate .sig-path-2 {
+  stroke-dasharray: 120;
+  stroke-dashoffset: 120;
+  animation: drawStroke 0.7s ease 0.8s forwards;
+}
+
+.signature-svg.animate .sig-flourish {
+  stroke-dasharray: 180;
+  stroke-dashoffset: 180;
+  animation: drawStroke 0.8s ease 1.1s forwards;
+}
+
+.signature-svg.animate .sig-dot {
+  opacity: 0;
+  animation: fadeDot 0.3s ease 1.3s forwards;
+}
+
+@keyframes drawStroke {
+  to { stroke-dashoffset: 0; }
+}
+
+@keyframes fadeDot {
+  to { opacity: 1; }
+}
+
+.contract-seal {
+  width: 68px;
+  height: 68px;
+  margin-top: -18px;
+  animation: stampSeal 0.45s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+@keyframes stampSeal {
+  from { transform: scale(1.8) rotate(-20deg); opacity: 0; }
+  to { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+.zaghrouta-box {
+  margin-top: 20px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(196, 155, 69, 0.35);
+  animation: sceneFadeIn 0.5s ease;
+}
+
+.zaghrouta-text {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 4.5vw, 1.95rem);
+  font-weight: 700;
+  color: var(--pink-deep);
+  margin: 0 0 8px;
+}
+
+.contract-note {
+  font-size: 0.85rem;
+  color: var(--brown-light);
+  margin: 0 0 16px;
+}
+
+/* ==========================================================================
+   CHARACTER LAYERED AVATAR SYSTEM
+   ========================================================================== */
+.avatar-layered {
+  position: relative;
+  width: 155px;
+  height: 232px;
+  flex-shrink: 0;
+}
+
+.avatar-layered img.char-layer {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   SCENE 2: 2D DRESS-UP GAME
+   ========================================================================== */
+.dressup-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 820px) {
+  .dressup-layout {
+    grid-template-columns: 1.05fr 1fr;
+    align-items: start;
+  }
+}
+
+.dressup-stage-card {
+  background: linear-gradient(180deg, #FFFDF9 0%, #F8EDE2 100%);
+  border: 2px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 18px 12px;
+  box-shadow: var(--shadow-soft);
+  text-align: center;
+}
+
+.dual-characters-stage {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 8px;
+  min-height: 265px;
+}
+
+.char-preview-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.char-name-tag {
+  margin-top: 4px;
+  background: var(--bg-card);
+  border: 1px solid var(--gold-soft);
+  padding: 3px 12px;
+  border-radius: 999px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--brown-dark);
+}
+
+.confirm-dialogue-box {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--gold-main);
+}
+
+.wardrobe-panel {
+  background: var(--bg-card);
+  border: 1.8px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.character-switch-tabs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.char-tab {
+  min-height: 46px;
+  border-radius: 14px;
+  border: 1.8px solid rgba(196, 155, 69, 0.4);
+  background: var(--bg-ivory);
+  color: var(--brown-mid);
+  font-family: inherit;
+  font-size: 0.98rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.char-tab.active {
+  background: var(--pink-soft);
+  border-color: var(--pink-deep);
+  color: var(--pink-deep);
+}
+
+.category-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+  justify-content: center;
+}
+
+.cat-pill {
+  min-height: 38px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1.5px solid rgba(196, 155, 69, 0.45);
+  background: var(--bg-ivory);
+  color: var(--brown-dark);
+  font-family: inherit;
+  font-size: 0.86rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.cat-pill.active {
+  background: var(--sage-green);
+  border-color: var(--sage-green);
+  color: #FFFDF9;
+}
+
+.wardrobe-items-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  max-height: 330px;
+  overflow-y: auto;
+  padding: 4px;
+}
+
+@media (min-width: 480px) {
+  .wardrobe-items-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.wardrobe-item-btn {
+  background: var(--bg-ivory);
+  border: 2px solid rgba(196, 155, 69, 0.35);
+  border-radius: 14px;
+  padding: 10px 8px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  font-family: inherit;
+  color: var(--brown-dark);
+  transition: all 0.18s ease;
+}
+
+.wardrobe-item-btn:hover {
+  border-color: var(--pink-mid);
+}
+
+.wardrobe-item-btn.selected {
+  background: #FFF3F6;
+  border-color: var(--pink-deep);
+  box-shadow: 0 4px 12px rgba(200, 94, 120, 0.18);
+}
+
+.wardrobe-swatch {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  border: 1.5px solid rgba(67, 46, 34, 0.15);
+}
+
+.wardrobe-item-label {
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.3;
+}
+
+.wardrobe-footer {
+  margin-top: 16px;
+}
+
+/* ==========================================================================
+   ILLUSTRATED DATE STOP STAGE (Stops 1–8)
+   ========================================================================== */
+.illustrated-scene-box {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 2px solid var(--gold-soft);
+  box-shadow: var(--shadow-soft);
+  background: var(--bg-cream);
+  min-height: 245px;
+}
+
+.scene-bg-img {
+  width: 100%;
+  height: 265px;
+  object-fit: cover;
+}
+
+@media (min-width: 640px) {
+  .scene-bg-img {
+    height: 320px;
+  }
+  .compact-scene .scene-bg-img {
+    height: 265px;
+  }
+}
+
+.scene-couple-overlay {
+  position: absolute;
+  bottom: 4px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 4px;
+  pointer-events: none;
+}
+
+.scene-char {
+  width: 112px;
+  height: 168px;
+}
+
+@media (min-width: 640px) {
+  .scene-char {
+    width: 132px;
+    height: 198px;
+  }
+}
+
+.shopkeeper-char {
+  width: 96px;
+  height: 148px;
+  object-fit: contain;
+  margin-right: 10px;
+}
+
+/* Table Plated Food/Waffles Overlay */
+.table-items-overlay {
+  position: absolute;
+  bottom: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  max-width: 85%;
+  z-index: 6;
+}
+
+.plated-item-img {
+  width: 58px;
+  height: 44px;
+  object-fit: contain;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.25));
+  animation: popIn 0.3s ease;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.5); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+/* ==========================================================================
+   INTERACTIVE CARDS (Waffles, Cute Store, Movies, Restaurant Menu)
+   ========================================================================== */
+.interactive-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 640px) {
+  .interactive-cards-grid.cols-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .interactive-cards-grid.cols-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+.choice-card {
+  background: var(--bg-card);
+  border: 2px solid rgba(196, 155, 69, 0.38);
+  border-radius: var(--radius-md);
+  padding: 12px 10px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-family: inherit;
+  color: var(--brown-dark);
+  transition: all 0.2s ease;
+  text-align: center;
+}
+
+.choice-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--pink-mid);
+}
+
+.choice-card.selected {
+  background: #FFF3F6;
+  border-color: var(--pink-deep);
+  box-shadow: 0 6px 16px rgba(200, 94, 120, 0.16);
+}
+
+.choice-card img {
+  width: 74px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.choice-card-title {
+  font-weight: 700;
+  font-size: 0.94rem;
+}
+
+.choice-check-badge {
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--bg-cream);
+  color: var(--brown-mid);
+}
+
+.choice-card.selected .choice-check-badge {
+  background: var(--pink-deep);
+  color: #FFFDF9;
+}
+
+/* ==========================================================================
+   STOP 3: CUTE BOUTIQUE & VISIBLE SHOPPING BAG
+   ========================================================================== */
+.boutique-workspace {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+@media (min-width: 820px) {
+  .boutique-workspace {
+    grid-template-columns: 1.5fr 1fr;
+    align-items: start;
+  }
+}
+
+.shopping-bag-panel {
+  background: var(--bg-card);
+  border: 2px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.shopping-bag-panel h3 {
+  margin: 0 0 10px;
+  font-size: 1.12rem;
+}
+
+.bag-visual-stage {
+  position: relative;
+  width: 160px;
+  height: 175px;
+  margin: 0 auto;
+}
+
+.bag-illustration {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.bag-items-floating {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2px;
+  width: 115px;
+}
+
+.bag-mini-thumb {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  animation: popIn 0.25s ease;
+}
+
+.bag-count-label {
+  font-weight: 700;
+  color: var(--pink-deep);
+  margin: 8px 0;
+  font-size: 0.92rem;
+}
+
+.mini-pill-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.mini-pill-list li {
+  background: var(--bg-cream);
+  border: 1px solid var(--gold-soft);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   STOP 4 & 8: QUANTITY STEPPER CARDS (GÉANT & FLOWER SHOP)
+   ========================================================================== */
+.geant-layout,
+.flower-shop-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 12px;
+}
+
+@media (min-width: 840px) {
+  .geant-layout,
+  .flower-shop-layout {
+    grid-template-columns: 1.55fr 1fr;
+    align-items: start;
+  }
+}
+
+.geant-products-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 560px) {
+  .geant-products-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.qty-product-card {
+  background: var(--bg-card);
+  border: 1.8px solid rgba(196, 155, 69, 0.35);
+  border-radius: var(--radius-md);
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  text-align: center;
+  box-shadow: var(--shadow-card);
+}
+
+.qty-product-card.has-qty {
+  border-color: var(--sage-green);
+  background: #F6FBF7;
+}
+
+.qty-product-card img {
+  width: 68px;
+  height: 68px;
+  object-fit: contain;
+}
+
+.qty-product-name {
+  font-weight: 700;
+  font-size: 0.9rem;
+  min-height: 2.4em;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.qty-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: none;
+  font-size: 1.2rem;
+  font-weight: 800;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  touch-action: manipulation;
+}
+
+.qty-btn.plus {
+  background: var(--sage-green);
+  color: #FFFDF9;
+}
+
+.qty-btn.minus {
+  background: var(--bg-cream);
+  color: var(--brown-dark);
+  border: 1px solid rgba(67, 46, 34, 0.25);
+}
+
+.qty-value {
+  min-width: 24px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--brown-dark);
+}
+
+.geant-cart-panel,
+.bouquet-composer-panel {
+  background: var(--bg-card);
+  border: 2px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-card);
+}
+
+.cart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.cart-header h3 {
+  margin: 0;
+  font-size: 1.12rem;
+}
+
+.total-badge {
+  background: var(--pink-deep);
+  color: #FFFDF9;
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 3px 12px;
+  border-radius: 999px;
+}
+
+.virtual-note {
+  font-size: 0.82rem;
+  color: var(--sage-green);
+  font-weight: 700;
+  margin: 0 0 12px;
+}
+
+.cart-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 290px;
+  overflow-y: auto;
+}
+
+.cart-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-ivory);
+  padding: 7px 12px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.cart-row-qty {
+  background: var(--gold-soft);
+  color: var(--brown-dark);
+  font-weight: 800;
+  padding: 2px 9px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+}
+
+.empty-cart-msg {
+  text-align: center;
+  color: var(--brown-light);
+  font-size: 0.9rem;
+  margin: 12px 0;
+}
+
+/* ==========================================================================
+   STOP 5: CINEMA SCREEN & DIGITAL TICKET
+   ========================================================================== */
+.cinema-screen-overlay {
+  position: absolute;
+  top: 22%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(255, 253, 249, 0.9);
+  color: var(--brown-dark);
+  padding: 6px 18px;
+  border-radius: 10px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(0.95rem, 3vw, 1.3rem);
+  text-align: center;
+  max-width: 58%;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+}
+
+.cinema-ticket-wrapper {
+  margin-top: 18px;
+}
+
+.cinema-ticket {
+  background: linear-gradient(135deg, #FFFDF9 0%, #F7EBDD 100%);
+  border: 2px solid var(--gold-main);
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+}
+
+@media (min-width: 600px) {
+  .cinema-ticket {
+    flex-direction: row;
+  }
+}
+
+.ticket-left {
+  padding: 18px 20px;
+  flex: 1;
+}
+
+.ticket-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--pink-deep);
+  letter-spacing: 0.04em;
+}
+
+.ticket-title {
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  margin: 4px 0 12px;
+  color: var(--brown-dark);
+}
+
+.ticket-meta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  font-size: 0.88rem;
+}
+
+.ticket-meta-grid span {
+  display: block;
+  color: var(--brown-light);
+  font-size: 0.78rem;
+}
+
+.ticket-right {
+  background: var(--brown-dark);
+  color: #FFFDF9;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-top: 2px dashed var(--gold-main);
+}
+
+@media (min-width: 600px) {
+  .ticket-right {
+    width: 145px;
+    border-top: none;
+    border-right: 2px dashed var(--gold-main);
+  }
+}
+
+.ticket-barcode {
+  width: 90px;
+  height: 36px;
+  background: repeating-linear-gradient(
+    90deg,
+    #FFFDF9 0px,
+    #FFFDF9 3px,
+    transparent 3px,
+    transparent 6px,
+    #FFFDF9 6px,
+    #FFFDF9 8px,
+    transparent 8px,
+    transparent 12px
+  );
+}
+
+.ticket-code {
+  font-size: 0.8rem;
+  letter-spacing: 1px;
+  color: var(--gold-soft);
+  font-weight: 700;
+}
+
+/* ==========================================================================
+   STOP 7: LUXURY RESTAURANT MENU SECTIONS
+   ========================================================================== */
+.menu-section {
+  margin-top: 18px;
+}
+
+.menu-section h3 {
+  margin: 0 0 10px;
+  font-size: 1.12rem;
+  color: var(--brown-dark);
+  border-right: 4px solid var(--gold-main);
+  padding-right: 10px;
+}
+
+/* ==========================================================================
+   STOP 8: LIVE VISUAL BOUQUET COMPOSER
+   ========================================================================== */
+.bouquet-stage {
+  position: relative;
+  width: 250px;
+  height: 270px;
+  margin: 8px auto 12px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.bouquet-stems-layer {
+  position: absolute;
+  top: 6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 230px;
+  height: 205px;
+  z-index: 2;
+}
+
+.bouquet-flower-stem {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  width: 64px;
+  height: 145px;
+  transform-origin: 50% 92%;
+  transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.14));
+}
+
+.bouquet-wrap-svg {
+  position: relative;
+  z-index: 4;
+  width: 220px;
+  height: 185px;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   SCENE 11: FAREWELL & SELFIE
+   ========================================================================== */
+.farewell-cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  margin-top: 16px;
+}
+
+@media (min-width: 740px) {
+  .farewell-cards-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.farewell-moment-card {
+  background: var(--bg-card);
+  border: 2px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 18px 14px;
+  text-align: center;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.farewell-illustration {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: 16px;
+}
+
+.polaroid-frame {
+  background: #FFFDF9;
+  padding: 12px 12px 18px;
+  border-radius: 16px;
+  border: 1.5px solid var(--gold-soft);
+  box-shadow: 0 8px 22px rgba(67, 46, 34, 0.1);
+}
+
+.polaroid-caption {
+  font-family: var(--font-serif);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--pink-deep);
+  margin: 10px 0 0;
+}
+
+/* ==========================================================================
+   SCENE 12: DIGITAL MAGAZINE (يوم مع ملكتي ❤️)
+   ========================================================================== */
+.magazine-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: var(--bg-card);
+  border: 1.8px solid var(--gold-soft);
+  border-radius: var(--radius-lg);
+  padding: 14px 18px;
+  margin-bottom: 12px;
+}
+
+.mag-toolbar-title h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+}
+
+.page-indicator {
+  font-size: 0.86rem;
+  color: var(--brown-light);
+  font-weight: 700;
+}
+
+.mag-chapter-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.mag-pill-btn {
+  min-height: 36px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  border: 1.4px solid rgba(196, 155, 69, 0.45);
+  background: var(--bg-card);
+  color: var(--brown-mid);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mag-pill-btn.active {
+  background: var(--pink-deep);
+  border-color: var(--pink-deep);
+  color: #FFFDF9;
+}
+
+.magazine-book {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.mag-page {
+  background: linear-gradient(180deg, #FFFDF9 0%, #FAF2E4 100%);
+  border: 2px solid var(--gold-main);
+  border-radius: 22px;
+  padding: 26px 20px;
+  box-shadow: 0 14px 36px rgba(67, 46, 34, 0.11);
+  display: none;
+  animation: pageTurn 0.4s ease;
+}
+
+.mag-page.active-page {
+  display: block;
+}
+
+@keyframes pageTurn {
+  from { opacity: 0; transform: translateX(-10px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.mag-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid rgba(196, 155, 69, 0.4);
+  padding-bottom: 10px;
+  margin-bottom: 18px;
+  font-size: 0.84rem;
+  color: var(--brown-light);
+  font-weight: 700;
+}
+
+.mag-page-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.5rem, 4vw, 2.05rem);
+  color: var(--brown-dark);
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.mag-cover-box {
+  text-align: center;
+  padding: 28px 16px;
+  border: 2px double var(--gold-main);
+  border-radius: 18px;
+  background: radial-gradient(circle at center, #FFFDF9 0%, #F7E8EC 100%);
+}
+
+.mag-cover-edition {
+  font-size: 0.86rem;
+  letter-spacing: 0.12em;
+  color: var(--sage-green);
+  font-weight: 800;
+}
+
+.mag-cover-main-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.1rem, 6vw, 3.1rem);
+  color: var(--pink-deep);
+  margin: 14px 0 10px;
+}
+
+.mag-cover-subtitle {
+  font-size: 1.08rem;
+  color: var(--brown-mid);
+  max-width: 480px;
+  margin: 0 auto 20px;
+}
+
+.mag-grid-items {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.mag-item-card {
+  background: #FFFDF9;
+  border: 1.4px solid var(--gold-soft);
+  border-radius: 14px;
+  padding: 10px 8px;
+  text-align: center;
+}
+
+.mag-item-card img {
+  width: 60px;
+  height: 54px;
+  margin: 0 auto 6px;
+  object-fit: contain;
+}
+
+.mag-item-card span {
+  display: block;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.mag-closing-quote {
+  font-family: var(--font-serif);
+  font-size: clamp(1.3rem, 4vw, 1.75rem);
+  line-height: 1.85;
+  text-align: center;
+  color: var(--pink-deep);
+  background: #FFF6F8;
+  border: 1.8px solid rgba(229, 135, 158, 0.55);
+  border-radius: 18px;
+  padding: 22px 18px;
+  margin-top: 18px;
+}
+
+.magazine-flip-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.mag-bottom-counter {
+  font-weight: 800;
+  color: var(--brown-dark);
+  min-width: 64px;
+  text-align: center;
+}
+
+/* ==========================================================================
+   PRINT & PDF EXPORT STYLESHEET (Professional Editorial Layout)
+   ========================================================================== */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 14mm;
+  }
+
+  body {
+    background: #FFFDF9 !important;
+    color: #2C1E16 !important;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+
+  .no-print,
+  .app-header,
+  .toast-banner,
+  .modal-overlay,
+  .magazine-toolbar,
+  .mag-chapter-pills,
+  .magazine-flip-controls {
+    display: none !important;
+  }
+
+  .scene {
+    display: none !important;
+    padding: 0 !important;
+  }
+
+  #scene-magazine {
+    display: block !important;
+  }
+
+  .magazine-book {
+    max-width: 100% !important;
+  }
+
+  .mag-page {
+    display: block !important;
+    box-shadow: none !important;
+    border: 2px solid #C49B45 !important;
+    border-radius: 14px !important;
+    margin-bottom: 18mm !important;
+    page-break-after: always;
+    break-after: page;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .mag-page:last-child {
+    page-break-after: auto;
+    break-after: auto;
+  }
+}
+/* ==========================================================================
+   3D CHARACTER LAYER CALIBRATION & BLENDING
+   ========================================================================== */
+.avatar-layered img.char-layer.char-3d-base {
+  z-index: 2;
+  filter: drop-shadow(0 6px 10px rgba(67, 46, 34, 0.16));
+}
+
+.avatar-layered img.char-layer.hair-back-layer {
+  z-index: 1;
+}
+
+.avatar-layered img.char-layer.outfit-layer {
+  z-index: 3;
+}
+
+.avatar-layered img.char-layer.hair-front-layer {
+  z-index: 4;
+}
+
+.avatar-layered img.char-layer.acc-layer {
+  z-index: 5;
+}
